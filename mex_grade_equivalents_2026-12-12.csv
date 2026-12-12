@@ -1,0 +1,63 @@
+metal,IS,EN,ISO,DIN,BS,AISI/SAE,AA,ASTM/UNS,SAE,JIS,GB/T,m_ex_grade_page
+steel,"IS 1570 C45","EN 10083-2 C45","ISO 683-1 C45",,"BS 970 EN8","AISI 1045",,,,"JIS G4051 S45C","GB/T 699 45",https://www.m-ex.in/steel/grade/is-1570-c45
+steel,"IS 5517 40C8","EN 10083-2 C40","ISO 683-1 C40",,"BS 970 EN8","AISI 1040",,,,"JIS G4051 S40C",,https://www.m-ex.in/steel/grade/is-5517-1993-40c8
+steel,"IS 4367 40Cr4Mo3","EN 10083-3 42CrMo4","ISO 683-2 42CrMo4",,"BS 970 EN19","SAE J404 4140",,,,"JIS G4105 SCM440","GB/T 3077 42CrMo",https://www.m-ex.in/steel/grade/bs-970-1955-en19
+steel,"IS 2062 E250A","EN 10025-2 S235JR",,,,"ASTM A36",,,,"JIS G3101 SS400","GB/T 700 Q235",https://www.m-ex.in/steel/grade/is-2062-e250a
+steel,,"EN ISO 683-17 100Cr6","ISO 683-17 100Cr6",,"BS 970 EN31","AISI 52100",,,,"JIS G4805 SUJ2","GB/T 18254 GCr15",https://www.m-ex.in/steel/grade/bs-970-1955-en31
+steel,,"EN 10087 11SMn30","ISO 683-18 11SMn30",,"BS 970 EN1A","SAE J403 1213",,,,"JIS G4804 SUM22",,https://www.m-ex.in/steel/grade/bs-970-1955-en1a
+steel,"IS 1570 C20",,,,"BS 970 EN3A","SAE J403 1020",,,,"JIS G4051 S20C",,https://www.m-ex.in/steel/grade/is-1570-c20
+steel,"IS 4367 40Ni6Cr4Mo3","EN 10083-3 34CrNiMo6","ISO 683-2 34CrNiMo6",,"BS 970 EN24","SAE J404 4340",,,,"JIS G4103 SNCM439","GB/T 3077 40CrNiMoA",https://www.m-ex.in/steel/grade/bs-970-1955-en24
+steel,,"EN 10084 20MnCr5","ISO 683-18 20MnCr5","DIN 17210 20MnCr5",,"AISI 5120",,,,"JIS G4104 SCr420","GB/T 3077 20CrMnTi",https://www.m-ex.in/steel/grade/en-10084-20mncr5
+steel,,"EN ISO 4957 X40CrMoV5-1",,,"BS 4659 BH13","ASTM A681 H13",,,,"JIS G4404 SKD61","GB/T 1299 4Cr5MoSiV1",https://www.m-ex.in/steel/grade/aisi-h13
+steel,,"EN ISO 4957 X155CrVMo12-1",,,"BS 4659 BD2","ASTM A681 D2",,,,"JIS G4404 SKD11",,https://www.m-ex.in/steel/grade/aisi-d2
+steel,"IS 4367 40Cr4","EN 10083-3 41Cr4","ISO 683-2 41Cr4",,,"AISI 5140",,,,"JIS G4104 SCr440",,https://www.m-ex.in/steel/grade/is-4367-40cr4
+steel,,"EN 10084 15NiCr13","ISO 683-3 15NiCr13",,"BS 970 EN36",,,,,"JIS G4102 SNC815",,https://www.m-ex.in/steel/grade/bs-970-1955-en36
+steel,"IS 2062 E350A","EN 10025-2 S355JR",,,,"ASTM A572 Grade 50",,,,"JIS G3106 SM490A",,https://www.m-ex.in/steel/grade/is-2062-e350a
+steel,,"EN 10084 20NiCrMo2-2","ISO 683-18 20NiCrMo2-2",,,"SAE J404 8620",,,,"JIS G4103 SNCM220",,https://www.m-ex.in/steel/grade/sae-8620
+steel,,"EN 10130 DC01",,"DIN 1654-2 C4C",,"SAE J403 1006",,,,"JIS G3141 SPCC",,https://www.m-ex.in/steel/grade/sae-j403-2014-1006
+steel,"IS 1570 C30",,,,"BS 970 EN5","AISI 1030",,,,"JIS G4051 S30C",,https://www.m-ex.in/steel/grade/is-1570-c30
+steel,"IS 4432 C10",,,,"BS 970 EN2","SAE J403 1010",,,,"JIS G4051 S10C",,https://www.m-ex.in/steel/grade/sae-j403-2014-1010
+steel,,"EN ISO 4957 X210Cr12",,,"BS 4659 BD3","ASTM A681 D3",,,,"JIS G4404 SKD1","GB/T 1299 Cr12",https://www.m-ex.in/steel/grade/aisi-d3
+steel,,"EN 10089 50CrV4",,,"BS 970 EN47","SAE J404 6150",,,,"JIS G4801 SUP10",,https://www.m-ex.in/steel/grade/en-10089-50crv4
+steel,,,,"DIN 17222 C75","BS 970 EN42","SAE J403 1075",,,,"JIS G3506 S75C",,https://www.m-ex.in/steel/grade/bs-970-1955-en42
+steel,,"EN 10083-2 28Mn6","ISO 683-1 28Mn6","DIN 17200 28Mn6","BS 970 EN15","SAE J403 1527",,,,,,https://www.m-ex.in/steel/grade/sae-j403-2014-1527
+steel,,"EN 10083-2 C55","ISO 683-1 C55",,"BS 970 EN9","AISI 1055",,,,"JIS G4051 S55C",,https://www.m-ex.in/steel/grade/bs-970-1955-en9
+steel,,"EN 10087 11SMnPb30","ISO 683-18 11SMnPb30",,"BS 970 EN1A Leaded","SAE J403 12L14",,,,"JIS G4804 SUM22L",,https://www.m-ex.in/steel/grade/bs-970-1955-en1a-leaded
+copper,,"EN 1976 CW004A (Cu-ETP)",,,,,,"UNS C11000",,"JIS H3100 C1100",,https://www.m-ex.in/copper/grade/uns-c11000
+copper,,"EN 12164 CW118C (CuTeP)",,"DIN 17666 2.1546 (CuTeP)",,,,"UNS C14500",,,,https://www.m-ex.in/copper/grade/uns-c14500
+copper,,"EN 1976 CW024A (Cu-DHP)",,,,,,"UNS C12200",,"JIS H3100 C1220",,https://www.m-ex.in/copper/grade/uns-c12200
+copper,,"EN 12163 CW101C (CuBe2)",,,,,,"UNS C17200",,"JIS H3130 C1720",,https://www.m-ex.in/copper/grade/uns-c17200
+copper,,"EN 1976 CW009A (Cu-OFE)",,,,,,"UNS C10100",,"JIS H3100 C1011",,https://www.m-ex.in/copper/grade/uns-c10100
+copper,,"EN 1976 CW008A (Cu-OF)",,,,,,"UNS C10200",,"JIS H3100 C1020",,https://www.m-ex.in/copper/grade/uns-c10200
+copper,,"EN 1976 CW023A (Cu-DLP)",,,,,,"UNS C12000",,"JIS H3100 C1201",,https://www.m-ex.in/copper/grade/uns-c12000
+copper,,"EN 12166 CW107C (CuFe2P)",,"DIN 17672 2.1310",,,,"UNS C19400",,,,https://www.m-ex.in/copper/grade/uns-c19400
+aluminium,,"EN 573-3 EN AW-7075",,,,,"AA 7075",,,"JIS H4000 A7075",,https://www.m-ex.in/aluminium/grade/aa-7075
+aluminium,,"EN 573-3 EN AW-2024",,,,,"AA 2024",,,"JIS H4000 A2024",,https://www.m-ex.in/aluminium/grade/aa-2024
+aluminium,,"EN 573-3 EN AW-6061",,,,,"AA 6061",,,"JIS H4000 A6061",,https://www.m-ex.in/aluminium/grade/aa-6061
+aluminium,,"EN 573-3 EN AW-3003",,,,,"AA 3003",,,"JIS H4000 A3003",,https://www.m-ex.in/aluminium/grade/aa-3003
+aluminium,,"EN 573-3 EN AW-1050A",,,,,"AA 1050",,,"JIS H4000 A1050",,https://www.m-ex.in/aluminium/grade/aa-1050
+aluminium,,"EN 573-3 EN AW-5052",,,,,"AA 5052",,,"JIS H4000 A5052",,https://www.m-ex.in/aluminium/grade/aa-5052
+aluminium,,"EN 573-3 EN AW-5083",,,,,"AA 5083",,,"JIS H4000 A5083",,https://www.m-ex.in/aluminium/grade/aa-5083
+brass,,"EN 12164 CuZn36Pb3 / CW603N",,,"BS 2874 CZ124",,,"UNS C36000",,,,https://www.m-ex.in/brass/grade/uns-c36000
+brass,,"EN 12163 CuZn30 / CW505L",,,"BS 2874 CZ106",,,"UNS C26000",,,,https://www.m-ex.in/brass/grade/uns-c26000
+brass,,"EN 12163/12165 CuZn38Sn1 / CW712R",,,"BS 2874 CZ112",,,"UNS C46400",,,,https://www.m-ex.in/brass/grade/uns-c46400
+brass,,"EN 12163 CuZn5 / CW500L",,,"BS 2874 CZ125",,,"UNS C21000",,,,https://www.m-ex.in/brass/grade/uns-c21000
+brass,,"EN 12166 CuZn15 / CW502L",,,"BS 2870 CZ102",,,"UNS C23000",,,,https://www.m-ex.in/brass/grade/uns-c23000
+brass,,"EN 12163 CuZn35 / CW507L",,,"BS 2874 CZ107",,,"UNS C27000",,,,https://www.m-ex.in/brass/grade/uns-c27000
+brass,,"EN 12163 CuZn40 / CW509L",,,"BS 2870 CZ109",,,"UNS C28000",,,,https://www.m-ex.in/brass/grade/uns-c28000
+brass,,"EN 12451 CuZn20Al2As / CW702R",,,"BS 2871 CZ110",,,"UNS C68700",,,,https://www.m-ex.in/brass/grade/uns-c68700
+bronze,,"EN 12163 CuSn5 / CW451K",,,"BS 2874 PB102",,,"UNS C51000",,,,https://www.m-ex.in/bronze/grade/uns-c51000
+bronze,,"EN 1982 CuSn7Zn4Pb7-C / CC493K",,,,,,"UNS C93200","SAE 660",,,https://www.m-ex.in/bronze/grade/uns-c93200
+bronze,,"EN 1982 CuAl10Fe2-C / CC331G",,,"BS 1400 AB2",,,"UNS C95400",,,,https://www.m-ex.in/bronze/grade/uns-c95400
+bronze,,"EN 12163 CuSn8 / CW459K",,,"BS 2874 PB104",,,"UNS C52100",,,,https://www.m-ex.in/bronze/grade/uns-c52100
+bronze,,"EN 1652 CuAl8Fe3Sn",,,"BS 2875 CA106",,,"UNS C61300",,,,https://www.m-ex.in/bronze/grade/uns-c61300
+bronze,,"EN 12163 CuAl10Ni5Fe4 / CW307G",,,"BS 2874 CA104",,,"UNS C63000",,,,https://www.m-ex.in/bronze/grade/uns-c63000
+bronze,,"EN 12163 CuSi3Mn1 / CW116C",,"DIN 1705 CuSi3Mn",,,,"UNS C65500",,,,https://www.m-ex.in/bronze/grade/uns-c65500
+zinc,,"EN 1179 Z1",,,,,,"ASTM SHG Zinc",,,,https://www.m-ex.in/zinc/grade/astm-shg-zinc
+zinc,,,"ISO 301 ZnAl4Ni",,,,,"ASTM Zamak 7",,,,https://www.m-ex.in/zinc/grade/astm-zamak-7
+zinc,,,"ISO 301 ZnAl11Cu1",,,,,"ASTM ZA-12",,,,https://www.m-ex.in/zinc/grade/astm-za-12
+zinc,,,"ISO 301 ZnAl27Cu2",,,,,"ASTM ZA-27",,,,https://www.m-ex.in/zinc/grade/astm-za-27
+zinc,,,"ISO 301 ZnAl8Cu1",,,,,"ASTM ZA-8",,,,https://www.m-ex.in/zinc/grade/astm-za-8
+zinc,,,"ISO 301 ZnAl4Cu3",,,,,"ASTM Zamak 2",,,,https://www.m-ex.in/zinc/grade/astm-zamak-2
+zinc,,,"ISO 301 ZnAl4",,,,,"ASTM Zamak 3",,,,https://www.m-ex.in/zinc/grade/astm-zamak-3
+zinc,,,"ISO 301 ZnAl4Cu1",,,,,"ASTM Zamak 5",,,,https://www.m-ex.in/zinc/grade/astm-zamak-5
